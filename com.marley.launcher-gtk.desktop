@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=launcher-gtk
+Comment=Native GTK4 and Libadwaita Wayland application drawer and visual studio
+Exec=launcher-gtk
+Icon=com.marley.launcher-gtk
+Terminal=false
+Type=Application
+Categories=Settings;DesktopSettings;GTK;
+Keywords=wayland;launcher;drawer;apps;menu;hyprland;sway;niri;gtk4;
+StartupNotify=true
+StartupWMClass=com.marley.launcher-gtk

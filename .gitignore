@@ -1,0 +1,20 @@
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Arch makepkg build artifacts (note: do not ignore src/)
+pkg/
+*.pkg.tar.*
+*.tar.gz
+*.tar.zst
+*.log
+
+# Editor / OS files
+*.swp
+*.swo
+*~
+.DS_Store
