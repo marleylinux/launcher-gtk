@@ -12,7 +12,7 @@ optdepends=(
   'hyprlock: Screen lock action from the drawer footer on Hyprland (or swaylock, gtklock, waylock)'
 )
 source=("$pkgname-$pkgver.tar.gz::https://github.com/marleylinux/launcher-gtk/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('e8fb6027c7f90d449b56c81ea491ca6195a1f7ac6789a696424a1c46e47f967a')
 
 package() {
   cd "$srcdir/$pkgname-$pkgver"
